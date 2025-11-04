@@ -1,0 +1,7 @@
+measurement:
+  operator:
+    name: cassi
+
+  noise:
+    name: gaussian
+    sigma: 0.01
